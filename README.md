@@ -268,7 +268,7 @@ The full list of known issues is in [docs/data_notes.md](docs/data_notes.md). Th
 - **Use the soil readings with caution.** The soil sensors proved unsuitable for the deployment conditions.
 
 **Metadata and ground truth**
-- **RWC samples come from `W3` only.** Each plant was sampled once: one leaf from each of eight plants per sampling day, except on day 12 (September 15), when seven plants gave two leaves each (`<plant>_1` the smallest fully extended leaf, `<plant>_2` the next youngest). The plants and dates are in the RWC sheet. Sampled plants have no BBCH estimate after their sampling date, so keep this in mind when using `W3` imagery from September 4 on. The `rwc` column is empty: compute RWC = (fw - dw) / (sw - dw).
+- **RWC samples come from `W3` only.** Each plant was sampled once: one leaf from each of eight plants per sampling day, except on day 12 (September 15), when seven plants gave two leaves each (`<plant>_1` the smallest fully extended leaf, `<plant>_2` the next youngest). The plants and dates are in the RWC sheet. Sampled plants have no BBCH estimate after their sampling date, so keep this in mind when using `W3` imagery from September 4 on. The `rwc` column is empty: compute RWC = (fw - dw) / (sw - dw). The leaves were cut at 11:30-11:35 (local time), between the 09 and 12 h runs; the times per day are in [docs/data_files.md](docs/data_files.md#rwc-sampling-times).
 - **Dates in the metadata workbook are day first** (D.M.Y). `metadata_rwc_par_en.xlsx` is the English version of `metadata_rwc_par.xlsx`, with the same sheets.
 - **Air sensor positions.** Sensor `1` is at `W3` and sensor `2` at `W1`; there is no air sensor at `W2`.
 

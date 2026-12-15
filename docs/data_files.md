@@ -143,6 +143,42 @@ Dates in the sheets are written day first (D.M.Y).
 The leaf scans and the per-plant photos from the last day are in the
 `Leaf Scans.zip` and `Plant Images.zip` archives.
 
+### RWC sampling times
+
+The workbook has no times of day for the RWC samples. The handwritten
+measurement sheets (not part of the dataset; their weights match the RWC
+sheet) give them, in local time (Europe/Berlin, CEST = UTC+2). All leaves of
+a sampling day were cut at the same time, in W3, and weighed fresh right
+after. Each day's leaves were scanned between cutting and rehydration: the
+creation time in each PDF of `Leaf Scans.zip` gives the scan time.
+
+| Date | Day | Leaves cut | Leaf scan | Rehydration | Drying (70 °C) |
+|---|---|---|---|---|---|
+| 2025-09-04 | 1 | 11:30 | 11:44 | 12:05-15:05 | ~15:25-18:25 |
+| 2025-09-06 | 3 | 11:30 | 11:50 | 12:04-15:05 | 15:16-18:16 |
+| 2025-09-08 | 5 | 11:32 | 11:53 | 12:03-15:04 | 15:17-18:17 |
+| 2025-09-09 | 6 | 11:31 | 11:51 | 12:02-(see note) | 15:18-18:18 |
+| 2025-09-10 | 7 | 11:33 | 11:48 | 12:00-15:00 | 15:14-18:14 |
+| 2025-09-11 | 8 | 11:32 | 11:51 | 12:01-15:03 | 15:14-18:14 |
+| 2025-09-14 | 11 | 11:35 | 12:13 | 12:20-15:20 | 15:31-18:31 |
+| 2025-09-15 | 12 | 11:35 | 12:20, 12:22 | 12:38-15:38 | 16:03-19:03 |
+
+On 2025-09-09 the sheet gives 12:03 as the end of rehydration, evidently a
+slip; with the 3 h used on every other day it ended about 15:02. On
+2025-09-15 both leaves of each plant were cut at 11:35; the two scan times are
+for the `_1` and `_2` leaves.
+
+A run passes the 72 W3 plants in about 11 minutes, starting about 23 minutes
+after the run hour. On the sampling dates every W3 capture of the 06, 07, 09
+and 10 h runs ended by 10:34, before the cutting, and every capture of the
+12 h run (and of the 13 h re-run on 2025-09-08) began at 12:23 or later, after
+it: from the 12 h run on, a sampled plant is imaged without its sampled leaf.
+No run on those dates has W3 captures between 10:34 and 12:23. A plant's
+capture time is in `metadata.timestamp` of its `hsi_000.json` and in
+`frames_<sensor>.csv`. Two W3 HSI slots in this window are missing: 06 h on
+2025-09-06 and 09 h on 2025-09-08 (see [data_notes.md](data_notes.md)), so on
+those dates only one pre-cutting HSI run exists (09 h and 06 h).
+
 ## Analysis output (`data/results_w5_mean_15_sa.xlsx`)
 
 Per-bed daily statistics of the 21 spectral indices from
