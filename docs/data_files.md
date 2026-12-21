@@ -147,9 +147,9 @@ The leaf scans and the per-plant photos from the last day are in the
 
 The workbook has no times of day for the RWC samples. The handwritten
 measurement sheets (not part of the dataset; their weights match the RWC
-sheet) give them, in local time (Europe/Berlin, CEST = UTC+2). All leaves of
-a sampling day were cut at the same time, in W3, and weighed fresh right
-after. Each day's leaves were scanned between cutting and rehydration: the
+sheet) give them, in local time (Europe/Berlin, CEST = UTC+2). They
+record one harvest time per sampling day, for all leaves of that day; the
+leaves were weighed fresh right after. Each day's leaves were scanned between cutting and rehydration: the
 creation time in each PDF of `Leaf Scans.zip` gives the scan time.
 
 | Date | Day | Leaves cut | Leaf scan | Rehydration | Drying (70 °C) |
@@ -170,10 +170,10 @@ for the `_1` and `_2` leaves.
 
 A run passes the 72 W3 plants in about 11 minutes, starting about 23 minutes
 after the run hour. On the sampling dates every W3 capture of the 06, 07, 09
-and 10 h runs ended by 10:34, before the cutting, and every capture of the
+and 10 h runs ended by 10:25, before the cutting, and every capture of the
 12 h run (and of the 13 h re-run on 2025-09-08) began at 12:23 or later, after
 it: from the 12 h run on, a sampled plant is imaged without its sampled leaf.
-No run on those dates has W3 captures between 10:34 and 12:23. A plant's
+No run on those dates has W3 captures between 10:25 and 12:23. A plant's
 capture time is in `metadata.timestamp` of its `hsi_000.json` and in
 `frames_<sensor>.csv`. Two W3 HSI slots in this window are missing: 06 h on
 2025-09-06 and 09 h on 2025-09-08 (see [data_notes.md](data_notes.md)), so on
